@@ -85,12 +85,17 @@ Program ini dirancang untuk membantu pencatatan transaksi laundry secara sederha
 
 ## Identitas Penyusun
 
-- **Nama:** Rafan Aydin Ro’si
-- **NIM:** 103032600179
-- **Kelas:** BS1IT-50-REG-01
-- **Mata Kuliah:** Berpikir Komputasional & Pengenalan Pemrograman (BKPP)
+   ```bash
+   - Nama: Rafan Aydin Ro’si
+   - NIM: 103032600179
+   - Kelas: BS1IT-50-REG-01
+   - Mata Kuliah: Berpikir Komputasional & Pengenalan Pemrograman (BKPP)
+   ```
 
-- **Nama:** Muhammad Davin Zaidan
-- **NIM:** 103032600185
-- **Kelas:** BS1IT-50-REG-01
-- **Mata Kuliah:** Berpikir Komputasional & Pengenalan Pemrograman (BKPP)
+   ```bash
+   - Nama: Muhammad Davin Zaidan
+   - NIM: 103032600185
+   - Kelas: BS1IT-50-REG-01
+   - Mata Kuliah: Berpikir Komputasional & Pengenalan Pemrograman (BKPP)
+   ```
+
